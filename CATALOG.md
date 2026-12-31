@@ -127,7 +127,7 @@ Proposed for the glossary. None is in the owner's glossary yet.
 
 ## Parent and child processes
 
-Each business process stands alone. A brief names another process only when one is the direct parent or child of the other. A child acts on the record its parent creates and would not exist without it. Proposed, for the owner to confirm:
+Each business process stands alone. A brief names another process only when one is the direct parent or child of the other. A child acts on the record its parent creates and would not exist without it. Confirmed by the owner on 2026-12-31:
 
 | Parent | Children |
 |---|---|

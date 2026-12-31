@@ -7,6 +7,7 @@ Once each weekday a fresh session takes the next queued process from `QUEUE.md`,
 
 ## Rules
 - One brief per run. Never more.
+- Each brief stands alone. It describes its process in its own stages and terms. It names another business process only in section 2, and only a direct parent or child listed in `CATALOG.md`. It never describes a process as a version of another one.
 - Use the next row marked Queued. Do not reorder the queue.
 - Use glossary terms as defined. Propose new ones in section 9. Do not use them elsewhere first.
 - Generic briefs carry no company data: no names, addresses, suppliers, customers, prices or rules from any company.

@@ -2,7 +2,7 @@
 
 Status: draft 0.1, 2026-12-31. Not approved. Written from general industry knowledge, not from measurements at any company. No row is a commitment to build.
 
-Purpose: one list of every business process where a person keys, re-keys, checks or chases information by hand, named with its standard industry term, so each can be considered for automation the way accounts payable was.
+Purpose: one list of every business process where a person keys, re-keys, checks or chases information by hand, named with its standard industry term, so each can be considered for automation on its own terms.
 
 ## Terms this catalog needs
 
@@ -71,7 +71,7 @@ Proposed for the glossary. None is in the owner's glossary yet.
 | 22 | Supplier master maintenance | Purchasing, AP | Onboards suppliers: W-9, terms, bank details | Supplier | New |
 | 23 | Receiving | Receiving clerk | Keys a receipt from the packing slip against the purchase order | Receipt | WMS |
 | 24 | Subcontract (outside processing) | Buyer, planner | Ships parts out, tracks them, receives them back | Subcontract PO, job | New |
-| 25 | Accounts payable invoice entry | AP clerk | Already a project. Not briefed here. | AP invoice | AP |
+| 25 | Accounts payable invoice entry | AP clerk | Keys supplier invoices and checks them against the purchase order and receipt | AP invoice | AP |
 | 26 | Freight audit | AP clerk, logistics | Checks carrier invoices against quoted rates and shipments | AP invoice | Freight terms only |
 | 27 | Expense report processing | AP clerk | Keys and checks employee expenses and card statements | AP invoice or journal | New |
 
@@ -125,8 +125,24 @@ Proposed for the glossary. None is in the owner's glossary yet.
 | 56 | Employee onboarding and training records | HR | Keys the new hire, tracks required training | Employee record | New |
 | 57 | Safety incident reporting | Safety manager | Keys incident reports and regulatory logs | Incident log | New |
 
+## Parent and child processes
+
+Each business process stands alone. A brief names another process only when one is the direct parent or child of the other. A child acts on the record its parent creates and would not exist without it. Proposed, for the owner to confirm:
+
+| Parent | Children |
+|---|---|
+| Quotation entry (2) | Cost estimating (3), quotation follow-up (4) |
+| Sales order entry (7) | Order acknowledgment (8), sales order change (9) |
+| Customer invoicing (10) | Cash application (11), collections (12), deduction and credit memo processing (13) |
+| Purchase order entry (19) | Purchase order acknowledgment (20), expediting (21) |
+| Receiving (23) | Receiving inspection (45) |
+| Job release and job traveler (36) | Material issue (37), labor reporting (38), production reporting and job close (39) |
+| Nonconformance and corrective action (47) | Supplier corrective action (48) |
+
+Every other process has no parent and no children in this catalog.
+
 ## What this draft does not have
 
 - **Volumes.** No row has transactions per month or hours per week. Ranking by value needs those numbers from one real company.
-- **Fit.** Whether a process suits a fixed pipeline like AP, a drafting assistant, or no automation is not judged here.
+- **Fit.** Whether a process suits a fixed pipeline, a drafting assistant, or no automation is judged in its brief, not here.
 - **Company specifics.** Nothing here was checked against how any one company does the work.

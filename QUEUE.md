@@ -19,7 +19,7 @@ A process scores one point for each test that holds. The score sets the order br
 |---|---|---|---|---|---|---|
 | 1 | 7 | Sales order entry | Customer purchase order | Quote, customer, price list | Sales order | Brief drafted |
 | 2 | 20 | Purchase order acknowledgment | Supplier confirmation | Purchase order | Updated price and promise date | Queued |
-| 3 | 11 | Cash application | Remittance advice, bank file | Open AR invoices | Cash receipt | Queued |
+| 3 | 11 | Cash application | Remittance advice, bank file | Open AR invoices | Cash receipt | Brief drafted |
 | 4 | 9 | Sales order change | Customer change request | Sales order | Updated sales order | Queued |
 | 5 | 26 | Freight audit | Carrier invoice | Shipment, quoted rate | AP invoice | Queued |
 | 6 | 27 | Expense report processing | Receipts, card statement | Policy, employee | AP invoice or journal | Queued |

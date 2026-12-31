@@ -7,7 +7,7 @@ Everything here is generic. It holds no company data: no names, suppliers, custo
 | File | What it is |
 |---|---|
 | `CATALOG.md` | The 57 business processes, grouped by end-to-end process. |
-| `QUEUE.md` | The order briefs are written in, and the status of each. |
+| `QUEUE.md` | The order briefs are written in. |
 | `templates/BRIEF.md` | The blank process brief. |
 | `briefs/` | One brief per process. `07-sales-order-entry.md` is the worked example. |
 | `LOOP.md` | How the weekday brief loop runs and how briefs are reviewed. |
@@ -18,4 +18,4 @@ Draft. A brief describes a process before any charter or code. Nothing here is a
 
 ## How to check it is working
 
-Each weekday a new draft pull request titled "Brief: <process>" appears, and the matching row in `QUEUE.md` reads "Brief drafted". If three briefs are waiting for review, the loop writes nothing that day and says so.
+Each weekday a new draft pull request titled "Brief: <process>" appears, adding one file under `briefs/`. If three briefs are waiting for review, the loop writes nothing that day and says so.

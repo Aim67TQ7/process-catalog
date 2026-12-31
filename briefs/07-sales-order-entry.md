@@ -12,7 +12,7 @@ A customer sends a purchase order. A person re-keys it into the ERP as a sales o
 ## 2. Parent and child processes
 | Relation | Process |
 |---|---|
-| Parent | Quotation entry (#2), when the order refers to a quote. Otherwise none. |
+| Parent | none |
 | Children | Order acknowledgment (#8), sales order change (#9). |
 
 ## 3. Trigger and input
